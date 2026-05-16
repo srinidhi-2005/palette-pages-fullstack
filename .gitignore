@@ -1,0 +1,67 @@
+# =========================
+# BACKEND (SPRING BOOT)
+# =========================
+
+demo/HELP.md
+demo/target/
+demo/.mvn/wrapper/maven-wrapper.jar
+
+# STS
+demo/.apt_generated
+demo/.classpath
+demo/.factorypath
+demo/.project
+demo/.settings/
+demo/.springBeans
+demo/.sts4-cache
+
+# IntelliJ IDEA
+demo/.idea/
+demo/*.iws
+demo/*.iml
+demo/*.ipr
+
+# NetBeans
+demo/nbproject/private/
+demo/nbbuild/
+demo/dist/
+demo/nbdist/
+demo/.nb-gradle/
+demo/build/
+
+# VS Code
+demo/.vscode/
+
+# Environment Variables
+demo/.env
+
+# =========================
+# FRONTEND (REACT)
+# =========================
+
+frontend/node_modules/
+frontend/build/
+
+frontend/.pnp
+frontend/.pnp.js
+
+frontend/coverage/
+
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# =========================
+# COMMON
+# =========================
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
